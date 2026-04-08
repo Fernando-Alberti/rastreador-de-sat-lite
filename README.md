@@ -25,7 +25,7 @@ git clone https://github.com/seu-usuario/sat-tracker.git
 cd sat-tracker
 
 ## Execute o script:
-python sat_tracker.py
+python rastreador_de_satélite.py
 
 ## Digite o nome da cidade quando solicitado.
 Exemplo:
